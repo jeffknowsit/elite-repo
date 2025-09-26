@@ -1,0 +1,33 @@
+{
+  "name": "safe-drug-distribution",
+  "version": "1.0.0",
+  "description": "Safe Drug Distribution using Blockchain & QR Codes - Hackathon Project",
+  "main": "index.js",
+  "scripts": {
+    "dev": "cd frontend && npm start",
+    "backend": "cd backend && node server.js",
+    "install-all": "npm install && cd frontend && npm install && cd ../backend && npm install",
+    "build": "cd frontend && npm run build",
+    "compile": "npx hardhat compile",
+    "deploy": "npx hardhat run scripts/deploy.js",
+    "test": "npx hardhat test"
+  },
+  "keywords": [
+    "blockchain",
+    "qr-codes",
+    "drug-tracking",
+    "supply-chain",
+    "solidity",
+    "ethereum"
+  ],
+  "author": "VIT Hackathon Team",
+  "license": "MIT",
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^2.0.0",
+    "hardhat": "^2.17.0"
+  },
+  "dependencies": {
+    "@openzeppelin/contracts": "^4.9.3",
+    "dotenv": "^16.3.1"
+  }
+}
